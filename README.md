@@ -1,5 +1,14 @@
 # CROCO Central Red Sea Parent
 
+> **Status note, 6 December 2026.** This repository is a completed, historical record and is
+> kept as it is. The active central Red Sea work (the full-width D0 parent, its 2019-2026
+> hindcasts, salinity and bathymetry work, and the offline D1 child) continues in
+> [croco-parent-D0](https://github.com/GageMele/croco-parent-D0); 40 m reef children in
+> [croco-child-D2](https://github.com/GageMele/croco-child-D2); the online D0 > D1 > D2 nest in
+> [CROCO-online-nesting](https://github.com/GageMele/CROCO-online-nesting); NPZD biogeochemistry in
+> [CROCO-biogeochemical-coupling](https://github.com/GageMele/CROCO-biogeochemical-coupling); and the
+> general workflow and lessons in [croco-skeleton](https://github.com/GageMele/croco-skeleton).
+
 Reproducible, beginner-readable documentation for the Central Red Sea parent configuration developed on KAUST Ibex.
 
 The repository records the workflow from domain design and GEBCO bathymetry through GLORYS/ERA5 forcing, CROCO compilation, a January 2024 run, monthly restarts, and scheduled QC. Large NetCDF inputs, outputs, executables, and credentials are intentionally excluded.
